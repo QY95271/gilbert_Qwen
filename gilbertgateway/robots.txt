@@ -1,0 +1,27 @@
+User-agent: *
+Allow: /
+
+# Sitemap
+Sitemap: https://gilbertgateway.com/sitemap.xml
+
+# Crawl-delay
+Crawl-delay: 1
+
+# Disallow admin and private directories (if any)
+Disallow: /admin/
+Disallow: /private/
+
+# Allow all public pages
+Allow: /shops/
+Allow: /dining/
+Allow: /events/
+Allow: /about/
+Allow: /contact/
+Allow: /directions/
+Allow: /careers/
+Allow: /privacy/
+
+# Common bot exclusions
+Disallow: /*?*
+Disallow: /*.json$
+Disallow: /*.xml$
